@@ -22,7 +22,7 @@ pagination:
   next_attr: "href"
 
 request:
-  user_agent: "PortfolioPriceScraper/1.0 (+https://github.com/)"
+  user_agent: "PortfolioPriceScraper/1.0 (+https://github.com/kwattakoning)"
   timeout: 15
   delay_seconds: 1.0               # polite pause between page requests
   max_pages: 3                     # safety cap

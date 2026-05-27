@@ -17,7 +17,7 @@ class ConfigError(ValueError):
 
 @dataclass
 class RequestSettings:
-    user_agent: str = "PortfolioPriceScraper/1.0 (+https://github.com/)"
+    user_agent: str = "PortfolioPriceScraper/1.0 (+https://github.com/kwattakoning)"
     timeout: float = 15.0
     delay_seconds: float = 1.0  # politeness pause between page requests
     max_pages: int = 3
